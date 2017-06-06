@@ -1,0 +1,5 @@
+Run SputnikVM on the actual Ethereum Classic blockchain. Currently we take advantage of That World's server infrastructure to conduct the regression. Due to the complexity of server monitoring, alerting, email setup and resource limitation, an "official" regression server will be delayed.
+
+The regression jobsets can be found at <https://jenkins.that.world/view/SputnikVM%20Blockchain%20Regression/>. Currently we are doing the regression for the [Frontier block range](https://jenkins.that.world/view/SputnikVM%20Blockchain%20Regression/job/SputnikVM%20Blockchain%20Regression%20Frontier/).
+
+Right now we are at block number 0xb542. The actual job and failure message can be found [here](https://jenkins.that.world/view/SputnikVM%20Blockchain%20Regression/job/SputnikVM%20Blockchain%20Regression%20Frontier/2/console).
