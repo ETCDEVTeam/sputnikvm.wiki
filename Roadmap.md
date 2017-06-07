@@ -1,11 +1,12 @@
 For actual roadmap of SputnikVM, visit <https://www.etcdevteam.com/roadmap.html>.
 
-## Initial Release
+## v0.1
 
 * [[Blockchain Regression]]
 * [[Documentation Process]]
 * [[Performance Improvements]]
+* [[Debugging API]]
 
-## v0.1
+## v0.2
 
 * [[SputnikVM RPC]]
