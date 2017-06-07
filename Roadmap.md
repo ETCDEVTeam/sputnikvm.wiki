@@ -8,4 +8,4 @@ For actual roadmap of SputnikVM, visit <https://www.etcdevteam.com/roadmap.html>
 
 ## v0.1
 
-[[SputnikVM RPC]]
+* [[SputnikVM RPC]]
