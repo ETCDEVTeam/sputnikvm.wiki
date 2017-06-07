@@ -4,7 +4,7 @@ For actual roadmap of SputnikVM, visit <https://www.etcdevteam.com/roadmap.html>
 
 * [[Blockchain Regression]]
 * [[Documentation Process]]
-* [[Reduce Memory Footprint]]
+* [[Performance Improvements]]
 
 ## v0.1
 
