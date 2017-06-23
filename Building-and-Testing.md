@@ -1,5 +1,3 @@
-# VM Developer
-
 ## Building SputnikVM
 ```
 $ git clone git@github.com:ethereumproject/sputnikvm.git
