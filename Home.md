@@ -1,4 +1,4 @@
 # General
 
 * [[Building and Testing]]
-* [[Maintainers]]
+* [[Note for Maintainers]]
