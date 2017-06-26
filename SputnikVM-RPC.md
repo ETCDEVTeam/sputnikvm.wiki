@@ -1,1 +1,0 @@
-When the regression test is finished, we might be able to work on the RPC protocol as specified in https://etcrfc.that.world/16-EVMJSON
