@@ -1,5 +1,3 @@
-# Application User
-
 ## Step to get a basic solidity contract executed using SputnikVM
 
 * ensure you have `solc` installed.
