@@ -1,5 +1,3 @@
-# VM User
-
 ## Methods of accessing `SputnikVM`:
 * Foreign Function interface
 * Service level asynchronous IO
