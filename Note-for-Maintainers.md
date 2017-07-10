@@ -4,6 +4,8 @@ Some notes for maintainers.
 
 To run the regression tests, use `regtests` tool with a Geth RPC API that has `debug_accountExist` support. There's also automate regression tests of selected blocks extracted from previously failed block numbers. To update the automate regression tests, run `regtests -r http://127.0.0.1:8545 -n res/numbers.json --record res/records.json`.
 
+**Please make sure of the patch you're using when running regtests.**
+
 ## Release Process
 
 We follow Cargo's [Semantic Versioning](http://doc.crates.io/manifest.html#the-version-field) for convenience of integration with Rust ecosystem, while this might subject to change.
