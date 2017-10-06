@@ -2,11 +2,11 @@
 ```
 $ git clone git@github.com:ethereumproject/sputnikvm.git
 $ cd sputnikvm
-$ cargo build --all
+$ cargo build --release --all
 ```
 ## SputnikVM Regression test
 Steps to reproduce:
-* Install Ethereum Classic Geth: `$ go install github.com/ethereumproject/go-ethereum/cmd/geth`.
+* Install Ethereum Classic Geth: `$ go get github.com/ethereumproject/go-ethereum && go install github.com/ethereumproject/go-ethereum/cmd/geth`.
 * Run Geth with this command: `$ ~/go/bin/geth --rpc --rpcaddr 127.0.0.1 --rpcport 8545`.
 * Wait for the chain to sync.
 * Clone SputnikVM: `$ git clone git@github.com:ethereumproject/sputnikvm.git`
