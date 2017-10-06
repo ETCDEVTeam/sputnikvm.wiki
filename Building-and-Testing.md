@@ -14,8 +14,8 @@ Steps to reproduce:
 * Change directory into the `regtests` directory `$ cd regtests`
 * Run Frontier regression tests: `$ RUST_BACKTRACE=1 cargo run --release -- --rpc http://127.0.0.1:8545 --number 1..1150000 --patch frontier`
 * Run Homestead regression tests: `$ RUST_BACKTRACE=1 cargo run --release -- --rpc http://127.0.0.1:8545 --number 1150000..2500000 --patch homestead`
-* Run EIP150 regression tests: `$ RUST_BACKTRACE=1 cargo run --release -- --rpc http://127.0.0.1:8545 --number 2500000..3000000 --patch frontier`
-* Run EIP160 regression tests: `$ RUST_BACKTRACE=1 cargo run --release -- --rpc http://127.0.0.1:8545 --number 3000000..4000000 --patch frontier`
+* Run EIP150 regression tests: `$ RUST_BACKTRACE=1 cargo run --release -- --rpc http://127.0.0.1:8545 --number 2500000..3000000 --patch eip150`
+* Run EIP160 regression tests: `$ RUST_BACKTRACE=1 cargo run --release -- --rpc http://127.0.0.1:8545 --number 3000000..4000000 --patch eip160`
 
 ## SputnikVM Common Unit Tests for all Ethereum implementations.
 These tests are a clone of github.com/ethereumproject/tests
